@@ -23,7 +23,7 @@
 - 🧩 Actively solving problems on **LeetCode** — linked lists, hashmaps, sliding window, binary search, BFS, and more
 - 🛠️ Building **[prm-ai-resource-manager](https://github.com/RexyA05/prm-ai-resource-manager)** — a full-stack AI-powered resource management app, my playground for learning applied AI
 - 💻 Comfortable in **Python** and **C**, currently picking up **React**, **TypeScript**, and AI/agent frameworks
-- 📫 Reach me at: **your.email@example.com**
+- 📫 Reach me at: **ritamvision@gmail.com**
 
 ---
 
