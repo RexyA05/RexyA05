@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Priyangshu Majumder</h1>
+<h1 align="center">I'm Priyangshu Majumder</h1>
 <h3 align="center">CS Student • Learning AI Engineering • Solving problems one commit at a time</h3>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 ### 🚀 About Me
 
-- 🎓 CS student — deep in **Data Structures & Algorithms**, with coursework in Operating Systems, Computer Organization & Architecture, and Design & Analysis of Algorithms
+- 🎓 CS student — deep in **Data Structures & Algorithms**, with coursework in Data Science.
 - 🌱 Currently **learning AI Engineering** — exploring how LLMs, agents, and RAG systems work, still early in the journey and figuring things out
 - 🧩 Actively solving problems on **LeetCode** — linked lists, hashmaps, sliding window, binary search, BFS, and more
 - 🛠️ Building **[prm-ai-resource-manager](https://github.com/RexyA05/prm-ai-resource-manager)** — a full-stack AI-powered resource management app, my playground for learning applied AI
